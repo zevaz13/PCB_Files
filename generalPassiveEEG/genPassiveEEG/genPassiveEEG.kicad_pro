@@ -486,7 +486,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../",
+      "plot": "gerbPassive/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
